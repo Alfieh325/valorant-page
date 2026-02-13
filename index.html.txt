@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Valorant Stats</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f1923;
+      color: #ece8e1;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    h1 {
+      color: #ff4655;
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+    .box {
+      background: rgba(31, 35, 38, 0.8);
+      border: 2px solid #ff4655;
+      border-radius: 15px;
+      padding: 30px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    a {
+      display: inline-block;
+      background: #ff4655;
+      color: white;
+      padding: 15px 30px;
+      font-size: 1.4rem;
+      text-decoration: none;
+      border-radius: 10px;
+      margin: 20px 0;
+    }
+    a:hover {
+      background: #e03e4d;
+    }
+    p {
+      font-size: 1.2rem;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>My Valorant Stats</h1>
+    
+    <p>Hey! This is my personal Valorant profile with all my stats, recent matches, rank, KDA, and more.</p>
+    
+    <!-- CHANGE THIS LINK to your actual Tracker.gg or Blitz profile URL -->
+    <a href="https://tracker.gg/valorant/profile/riot/YOURNAME%23TAG/overview" target="_blank">
+      Click here to see my stats →
+    </a>
+    
+    <p>(Powered by Tracker.gg — super easy and always up-to-date)</p>
+    
+    <p style="font-size: 1rem; margin-top: 40px; color: #aaa;">
+      Made with love • February 2026
+    </p>
+  </div>
+</body>
+</html>
